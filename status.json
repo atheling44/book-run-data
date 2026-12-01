@@ -1,11 +1,7 @@
 {
- "date": "2026-12-01",
- "checkedAt": "2026-12-01T07:07+09:00",
+ "date": "2026-12-02",
+ "checkedAt": "2026-12-02T07:00+09:00",
  "sites": {
-  "서대문구": {
-   "why": "검색 결과가 0권",
-   "since": "2026-12-01"
-  },
   "lib.nonsan.go.kr": {
    "why": "응답 없음 (fetch failed · ECONNREFUSED)",
    "since": "2026-11-13"
