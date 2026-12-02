@@ -1,6 +1,6 @@
 {
- "date": "2026-12-02",
- "checkedAt": "2026-12-02T07:00+09:00",
+ "date": "2026-12-03",
+ "checkedAt": "2026-12-03T07:02+09:00",
  "sites": {
   "lib.nonsan.go.kr": {
    "why": "응답 없음 (fetch failed · ECONNREFUSED)",
