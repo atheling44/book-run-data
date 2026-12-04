@@ -1,11 +1,7 @@
 {
- "date": "2026-12-04",
- "checkedAt": "2026-12-04T07:02+09:00",
+ "date": "2026-12-05",
+ "checkedAt": "2026-12-05T07:02+09:00",
  "sites": {
-  "lib.ddc.go.kr": {
-   "why": "응답 없음 (도서관 응답이 너무 늦어요)",
-   "since": "2026-12-04"
-  },
   "lib.nonsan.go.kr": {
    "why": "응답 없음 (fetch failed · ECONNREFUSED)",
    "since": "2026-11-13"
@@ -50,10 +46,6 @@
    "why": "응답 없음 (HTTP 404)",
    "since": "2026-11-05"
   },
-  "sbl.or.kr": {
-   "why": "응답 없음 (HTTP 500)",
-   "since": "2026-12-04"
-  },
   "lib.eumseong.go.kr": {
    "why": "응답 없음 (HTTP 404)",
    "since": "2026-10-23"
@@ -69,10 +61,6 @@
   "usdl.or.kr": {
    "why": "응답 없음 (HTTP 500)",
    "since": "2026-11-09"
-  },
-  "library.seogu.gwangju.kr": {
-   "why": "앱 업데이트 대기(0.9.82)",
-   "since": "2026-11-25"
   }
  },
  "libraries": {
