@@ -1,6 +1,6 @@
 {
- "date": "2026-12-05",
- "checkedAt": "2026-12-05T07:02+09:00",
+ "date": "2026-12-06",
+ "checkedAt": "2026-12-06T07:00+09:00",
  "sites": {
   "lib.nonsan.go.kr": {
    "why": "응답 없음 (fetch failed · ECONNREFUSED)",
@@ -25,6 +25,10 @@
   "cheonan.go.kr": {
    "why": "응답 없음 (fetch failed · ECONNRESET)",
    "since": "2026-11-07"
+  },
+  "ysplib.go.kr": {
+   "why": "응답 없음 (도서관 응답이 너무 늦어요)",
+   "since": "2026-12-06"
   },
   "taean.go.kr": {
    "why": "응답 없음 (도서관 응답이 너무 늦어요)",
