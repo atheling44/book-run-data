@@ -1,6 +1,6 @@
 {
- "date": "2026-12-09",
- "checkedAt": "2026-12-09T07:00+09:00",
+ "date": "2026-12-10",
+ "checkedAt": "2026-12-10T07:01+09:00",
  "sites": {
   "lib.nonsan.go.kr": {
    "why": "응답 없음 (fetch failed · ECONNREFUSED)",
@@ -50,10 +50,6 @@
    "why": "응답 없음 (HTTP 404)",
    "since": "2026-10-23"
   },
-  "lib.ganghwa.go.kr": {
-   "why": "응답 없음 (도서관 응답이 너무 늦어요)",
-   "since": "2026-12-09"
-  },
   "michuhollib.go.kr": {
    "why": "응답 없음 (fetch failed · EAI_AGAIN)",
    "since": "2026-11-11"
@@ -61,6 +57,10 @@
   "usnl.or.kr": {
    "why": "검색 결과가 0권",
    "since": "2026-11-09"
+  },
+  "library.seogu.gwangju.kr": {
+   "why": "검색 결과가 0권",
+   "since": "2026-12-10"
   },
   "usdl.or.kr": {
    "why": "응답 없음 (HTTP 500)",
