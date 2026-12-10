@@ -1,7 +1,11 @@
 {
- "date": "2026-12-10",
- "checkedAt": "2026-12-10T07:01+09:00",
+ "date": "2026-12-11",
+ "checkedAt": "2026-12-11T07:02+09:00",
  "sites": {
+  "anseong.go.kr": {
+   "why": "검색 결과가 0권",
+   "since": "2026-12-11"
+  },
   "lib.nonsan.go.kr": {
    "why": "응답 없음 (fetch failed · ECONNREFUSED)",
    "since": "2026-11-13"
@@ -58,13 +62,13 @@
    "why": "검색 결과가 0권",
    "since": "2026-11-09"
   },
-  "library.seogu.gwangju.kr": {
-   "why": "검색 결과가 0권",
-   "since": "2026-12-10"
-  },
   "usdl.or.kr": {
    "why": "응답 없음 (HTTP 500)",
    "since": "2026-11-09"
+  },
+  "library.seogu.gwangju.kr": {
+   "why": "앱 업데이트 대기(0.9.83)",
+   "since": "2026-12-10"
   }
  },
  "libraries": {
