@@ -1,11 +1,7 @@
 {
- "date": "2026-12-11",
- "checkedAt": "2026-12-11T07:02+09:00",
+ "date": "2026-12-12",
+ "checkedAt": "2026-12-12T07:02+09:00",
  "sites": {
-  "anseong.go.kr": {
-   "why": "검색 결과가 0권",
-   "since": "2026-12-11"
-  },
   "lib.nonsan.go.kr": {
    "why": "응답 없음 (fetch failed · ECONNREFUSED)",
    "since": "2026-11-13"
@@ -37,6 +33,10 @@
   "lib.sunchang.go.kr": {
    "why": "응답 없음 (fetch failed · ECONNREFUSED)",
    "since": "2026-11-26"
+  },
+  "lib.wanju.go.kr": {
+   "why": "응답 없음 (fetch failed · UNABLE_TO_VERIFY_LEAF_SIGNATURE)",
+   "since": "2026-12-12"
   },
   "yslib.yeosu.go.kr": {
    "why": "응답 없음 (도서관 응답이 너무 늦어요)",
@@ -75,10 +75,6 @@
   "인천광역시|연수구|선학역스마트도서관": {
    "why": "이 도서관으로 찾았는데 다른 이름만 나옴: 송도문화마루스마트도서관",
    "since": "2026-12-04"
-  },
-  "경상남도|김해시|율하e편한작은도서관": {
-   "why": "이 도서관으로 찾았는데 다른 이름만 나옴: e편한세상봉황역아파트작은도서관",
-   "since": "2026-12-07"
   }
  },
  "dataVersion": 1796991510
