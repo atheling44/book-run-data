@@ -1,6 +1,6 @@
 {
- "date": "2026-12-12",
- "checkedAt": "2026-12-12T07:02+09:00",
+ "date": "2026-12-13",
+ "checkedAt": "2026-12-13T07:00+09:00",
  "sites": {
   "lib.nonsan.go.kr": {
    "why": "응답 없음 (fetch failed · ECONNREFUSED)",
@@ -33,10 +33,6 @@
   "lib.sunchang.go.kr": {
    "why": "응답 없음 (fetch failed · ECONNREFUSED)",
    "since": "2026-11-26"
-  },
-  "lib.wanju.go.kr": {
-   "why": "응답 없음 (fetch failed · UNABLE_TO_VERIFY_LEAF_SIGNATURE)",
-   "since": "2026-12-12"
   },
   "yslib.yeosu.go.kr": {
    "why": "응답 없음 (도서관 응답이 너무 늦어요)",
