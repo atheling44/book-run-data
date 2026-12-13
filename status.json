@@ -1,7 +1,15 @@
 {
- "date": "2026-12-13",
- "checkedAt": "2026-12-13T07:00+09:00",
+ "date": "2026-12-14",
+ "checkedAt": "2026-12-14T07:00+09:00",
  "sites": {
+  "anseong.go.kr": {
+   "why": "검색 결과가 0권",
+   "since": "2026-12-14"
+  },
+  "jinbolib.cs.go.kr": {
+   "why": "응답 없음 (HTTP 500)",
+   "since": "2026-12-14"
+  },
   "lib.nonsan.go.kr": {
    "why": "응답 없음 (fetch failed · ECONNREFUSED)",
    "since": "2026-11-13"
