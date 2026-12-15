@@ -1,11 +1,7 @@
 {
- "date": "2026-12-15",
- "checkedAt": "2026-12-15T07:06+09:00",
+ "date": "2026-12-16",
+ "checkedAt": "2026-12-16T07:00+09:00",
  "sites": {
-  "anseong.go.kr": {
-   "why": "검색 결과가 0권",
-   "since": "2026-12-14"
-  },
   "용산구": {
    "why": "응답 없음 (HTTP 404)",
    "since": "2026-12-15"
@@ -13,6 +9,10 @@
   "lib.nonsan.go.kr": {
    "why": "응답 없음 (fetch failed · ECONNREFUSED)",
    "since": "2026-11-13"
+  },
+  "gongjulib.go.kr": {
+   "why": "검색 결과가 0권",
+   "since": "2026-12-16"
   },
   "dangjin.go.kr": {
    "why": "응답 없음 (fetch failed · ECONNREFUSED)",
@@ -45,10 +45,6 @@
   "yslib.yeosu.go.kr": {
    "why": "응답 없음 (도서관 응답이 너무 늦어요)",
    "since": "2026-11-01"
-  },
-  "yeongamlibsch.or.kr": {
-   "why": "검색 결과가 0권",
-   "since": "2026-12-15"
   },
   "oc.go.kr": {
    "why": "검색 결과가 0권",
