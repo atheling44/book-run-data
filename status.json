@@ -1,6 +1,6 @@
 {
- "date": "2026-12-17",
- "checkedAt": "2026-12-17T07:01+09:00",
+ "date": "2026-12-18",
+ "checkedAt": "2026-12-18T07:02+09:00",
  "sites": {
   "lib.nonsan.go.kr": {
    "why": "응답 없음 (fetch failed · ECONNREFUSED)",
@@ -69,6 +69,46 @@
   "용산구": {
    "why": "앱 업데이트 대기(0.9.85)",
    "since": "2026-12-16"
+  },
+  "gimpo.go.kr": {
+   "why": "앱 업데이트 대기(0.9.86)",
+   "since": "2026-12-17"
+  },
+  "haeundae.go.kr": {
+   "why": "앱 업데이트 대기(0.9.86)",
+   "since": "2026-12-17"
+  },
+  "jglib.gijang.go.kr": {
+   "why": "앱 업데이트 대기(0.9.86)",
+   "since": "2026-12-17"
+  },
+  "lib.geoje.go.kr": {
+   "why": "앱 업데이트 대기(0.9.86)",
+   "since": "2026-12-17"
+  },
+  "lib.gwangyang.go.kr": {
+   "why": "앱 업데이트 대기(0.9.86)",
+   "since": "2026-12-17"
+  },
+  "lib.yeongju.go.kr": {
+   "why": "앱 업데이트 대기(0.9.86)",
+   "since": "2026-12-17"
+  },
+  "library.gyeongju.go.kr": {
+   "why": "앱 업데이트 대기(0.9.86)",
+   "since": "2026-12-17"
+  },
+  "library.sokcho.go.kr": {
+   "why": "앱 업데이트 대기(0.9.86)",
+   "since": "2026-12-17"
+  },
+  "library.suncheon.go.kr": {
+   "why": "앱 업데이트 대기(0.9.86)",
+   "since": "2026-12-17"
+  },
+  "tongyeonglib.or.kr": {
+   "why": "앱 업데이트 대기(0.9.86)",
+   "since": "2026-12-17"
   }
  },
  "libraries": {
