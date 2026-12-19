@@ -1,7 +1,11 @@
 {
- "date": "2026-12-19",
- "checkedAt": "2026-12-19T07:02+09:00",
+ "date": "2026-12-20",
+ "checkedAt": "2026-12-20T07:00+09:00",
  "sites": {
+  "myclib.or.kr": {
+   "why": "응답 없음 (도서관 응답이 너무 늦어요)",
+   "since": "2026-12-20"
+  },
   "lib.nonsan.go.kr": {
    "why": "응답 없음 (fetch failed · ECONNREFUSED)",
    "since": "2026-11-13"
@@ -109,6 +113,10 @@
   "tongyeonglib.or.kr": {
    "why": "앱 업데이트 대기(0.9.86)",
    "since": "2026-12-17"
+  },
+  "anseong.go.kr": {
+   "why": "앱 업데이트 대기(0.9.87)",
+   "since": "2026-12-19"
   }
  },
  "libraries": {
