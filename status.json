@@ -1,7 +1,11 @@
 {
- "date": "2026-12-21",
- "checkedAt": "2026-12-21T07:00+09:00",
+ "date": "2026-12-22",
+ "checkedAt": "2026-12-22T07:06+09:00",
  "sites": {
+  "suwonlib.go.kr": {
+   "why": "응답 없음 (terminated · UND_ERR_SOCKET)",
+   "since": "2026-12-22"
+  },
   "myclib.or.kr": {
    "why": "응답 없음 (도서관 응답이 너무 늦어요)",
    "since": "2026-12-20"
@@ -37,6 +41,10 @@
   "taean.go.kr": {
    "why": "응답 없음 (도서관 응답이 너무 늦어요)",
    "since": "2026-10-31"
+  },
+  "gjl.gimje.go.kr": {
+   "why": "응답 없음 (HTTP 503)",
+   "since": "2026-12-22"
   },
   "lib.sunchang.go.kr": {
    "why": "응답 없음 (fetch failed · ECONNREFUSED)",
