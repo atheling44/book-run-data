@@ -1,7 +1,11 @@
 {
- "date": "2026-12-23",
- "checkedAt": "2026-12-23T07:00+09:00",
+ "date": "2026-12-24",
+ "checkedAt": "2026-12-24T07:01+09:00",
  "sites": {
+  "anseong.go.kr": {
+   "why": "대출 상태를 못 읽음 (평소 94% → 19%) — 화면 짜임이 바뀐 듯",
+   "since": "2026-12-24"
+  },
   "myclib.or.kr": {
    "why": "응답 없음 (도서관 응답이 너무 늦어요)",
    "since": "2026-12-20"
@@ -33,10 +37,6 @@
   "cheonan.go.kr": {
    "why": "응답 없음 (fetch failed · ECONNRESET)",
    "since": "2026-11-07"
-  },
-  "ysplib.go.kr": {
-   "why": "검색 결과가 0권",
-   "since": "2026-12-23"
   },
   "taean.go.kr": {
    "why": "응답 없음 (도서관 응답이 너무 늦어요)",
@@ -73,54 +73,6 @@
   "usdl.or.kr": {
    "why": "응답 없음 (HTTP 500)",
    "since": "2026-11-09"
-  },
-  "용산구": {
-   "why": "앱 업데이트 대기(0.9.85)",
-   "since": "2026-12-16"
-  },
-  "gimpo.go.kr": {
-   "why": "앱 업데이트 대기(0.9.86)",
-   "since": "2026-12-17"
-  },
-  "haeundae.go.kr": {
-   "why": "앱 업데이트 대기(0.9.86)",
-   "since": "2026-12-17"
-  },
-  "jglib.gijang.go.kr": {
-   "why": "앱 업데이트 대기(0.9.86)",
-   "since": "2026-12-17"
-  },
-  "lib.geoje.go.kr": {
-   "why": "앱 업데이트 대기(0.9.86)",
-   "since": "2026-12-17"
-  },
-  "lib.gwangyang.go.kr": {
-   "why": "앱 업데이트 대기(0.9.86)",
-   "since": "2026-12-17"
-  },
-  "lib.yeongju.go.kr": {
-   "why": "앱 업데이트 대기(0.9.86)",
-   "since": "2026-12-17"
-  },
-  "library.gyeongju.go.kr": {
-   "why": "앱 업데이트 대기(0.9.86)",
-   "since": "2026-12-17"
-  },
-  "library.sokcho.go.kr": {
-   "why": "앱 업데이트 대기(0.9.86)",
-   "since": "2026-12-17"
-  },
-  "library.suncheon.go.kr": {
-   "why": "앱 업데이트 대기(0.9.86)",
-   "since": "2026-12-17"
-  },
-  "tongyeonglib.or.kr": {
-   "why": "앱 업데이트 대기(0.9.86)",
-   "since": "2026-12-17"
-  },
-  "anseong.go.kr": {
-   "why": "앱 업데이트 대기(0.9.87)",
-   "since": "2026-12-19"
   },
   "gjl.gimje.go.kr": {
    "why": "앱 업데이트 대기(0.9.88)",
