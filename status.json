@@ -1,6 +1,6 @@
 {
- "date": "2026-12-25",
- "checkedAt": "2026-12-25T07:02+09:00",
+ "date": "2026-12-26",
+ "checkedAt": "2026-12-26T07:02+09:00",
  "sites": {
   "lib.nonsan.go.kr": {
    "why": "응답 없음 (fetch failed · ECONNREFUSED)",
@@ -65,10 +65,6 @@
   "usnl.or.kr": {
    "why": "검색 결과가 0권",
    "since": "2026-11-09"
-  },
-  "lib.bukgu.gwangju.kr": {
-   "why": "응답 없음 (도서관 응답이 너무 늦어요)",
-   "since": "2026-12-25"
   },
   "usdl.or.kr": {
    "why": "응답 없음 (HTTP 500)",
