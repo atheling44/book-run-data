@@ -1,7 +1,11 @@
 {
- "date": "2027-01-01",
- "checkedAt": "2027-01-01T07:02+09:00",
+ "date": "2027-01-02",
+ "checkedAt": "2027-01-02T07:02+09:00",
  "sites": {
+  "lib.gumi.go.kr": {
+   "why": "응답 없음 (HTTP 404)",
+   "since": "2027-01-02"
+  },
   "lib.nonsan.go.kr": {
    "why": "응답 없음 (fetch failed · ECONNREFUSED)",
    "since": "2026-11-13"
